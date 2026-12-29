@@ -37,3 +37,9 @@
 .movie-card__rating {
   color: #ff7900;
 }
+
+.movie-card__link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
